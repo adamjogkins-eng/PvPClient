@@ -1,5 +1,23 @@
+# Gradle
 .gradle/
 build/
-run/
+
+# IDE
 .idea/
 *.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Java
+*.class
+*.log
+hs_err_pid*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fabric
+run/

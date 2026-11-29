@@ -1,1 +1,65 @@
-MIT License
+PvP Client Non-Commercial License
+
+Copyright (c) 2026 adamjogkins-eng
+
+1. Definitions
+
+"PvP Client" means the source code, compiled files, assets, documentation, and associated materials in this repository.
+
+"You" means any person or organization using, modifying, distributing, or publishing PvP Client or a modified version of it.
+
+"Monetization" means receiving money, cryptocurrency, gift cards, paid subscriptions, donations conditioned on access, advertising revenue, sponsorship, or any other financial benefit directly connected to PvP Client or a modified version of it.
+
+2. Permissions
+
+You may:
+
+- Use PvP Client for personal, non-commercial purposes.
+- View, modify, and build the source code.
+- Share unmodified or modified copies for free.
+- Create forks and pull requests.
+- Use PvP Client in private modpacks or with friends, provided no monetization occurs.
+
+3. Attribution requirement
+
+You must provide clear and visible credit to the original author in at least one of the following places:
+
+- The mod description or Credits section
+- The project README
+- A visible in-game credits or about screen
+- A public repository, page, or post where the modified version is shared
+
+Credit must include the original project name, "PvP Client", and a link to the original repository when reasonably possible.
+
+4. Commercial restriction
+
+You may not:
+
+- Sell PvP Client or any modified version of it.
+- Charge money for access to PvP Client or any modified version.
+- Put PvP Client features behind a paywall, subscription, donation goal, ad, sponsor requirement, key system, or other paid-access mechanism.
+- Use PvP Client or modified versions as part of a paid product, paid service, paid modpack, paid server perk, or paid distribution channel.
+- Accept payment in exchange for access to PvP Client or modified versions.
+
+Donations that are completely optional and do not unlock, gate, or promote access to PvP Client features are allowed only if they do not constitute monetization of the project itself.
+
+5. Modified versions
+
+Modified versions must:
+
+- Remain free to access and use.
+- Include the same non-commercial restrictions.
+- Include clear attribution to the original PvP Client project.
+- Not imply that the original author endorses, maintains, or is responsible for the modified version.
+
+6. No warranty
+
+PvP Client is provided "as is", without warranty of any kind. The author is not responsible for damages, account actions, server punishments, data loss, or any other consequences resulting from use of this software.
+
+7. Termination
+
+If you violate this license, your permission to use, modify, distribute, or publish PvP Client ends immediately. You must stop distribution and remove hosted copies where reasonably possible.
+
+8. Acceptance
+
+By using, modifying, distributing, or publishing PvP Client, you agree to these terms.
